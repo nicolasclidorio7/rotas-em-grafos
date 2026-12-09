@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grafos: Dijkstra, A* e B*</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 820px; margin: 30px auto; line-height: 1.5; }
+    button { padding: 8px 14px; margin-right: 8px; cursor: pointer; }
+    pre { background: #f4f4f4; padding: 14px; border-radius: 6px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Busca em Grafos: Dijkstra, A* e B*</h1>
+  <p>Origem: <strong>A</strong> → Destino: <strong>G</strong></p>
+
+  <div>
+    <button onclick="executar('dijkstra')">Rodar Dijkstra</button>
+    <button onclick="executar('astar')">Rodar A*</button>
+    <button onclick="executar('bstar')">Rodar B* (didático)</button>
+    <button onclick="compararTodos()">Comparar Todos</button>
+  </div>
+
+  <table id="tabela">
+    <thead>
+      <tr>
+        <th>Algoritmo</th>
+        <th>Caminho</th>
+        <th>Custo Total</th>
+        <th>Nós Visitados</th>
+      </tr>
+    </thead>
+    <tbody id="corpo-tabela"></tbody>
+  </table>
+
+  <h3>Log de Execução</h3>
+  <pre id="saida">Clique em um botão para executar a demonstração.</pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
